@@ -1,89 +1,89 @@
 {
-  "last_updated": "2026-12-17T12:02:50Z",
+  "last_updated": "2026-12-17T17:52:37Z",
   "stocks": [
     {
       "ticker": "AAPL",
       "name": "Apple Inc.",
       "description": "Consumer electronics, software and services. Maker of iPhone, Mac, iPad and the iOS ecosystem.",
       "color": "#555555",
-      "price": 326.57,
-      "prev_close": 326.91,
-      "change_pct": -0.1,
-      "trailing_pe": 36.4,
+      "price": 329.21,
+      "prev_close": 327.16,
+      "change_pct": 0.63,
+      "trailing_pe": 36.7,
       "eps": 8.98,
-      "market_cap": 4745774759936
+      "market_cap": 4784139534336
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
       "description": "Enterprise software, cloud computing (Azure), and productivity tools including Office 365 and Teams.",
       "color": "#0078d4",
-      "price": 422.29,
-      "prev_close": 424.5,
-      "change_pct": -0.52,
-      "trailing_pe": 22.0,
+      "price": 440.49,
+      "prev_close": 424.02,
+      "change_pct": 3.88,
+      "trailing_pe": 23.0,
       "eps": 19.16,
-      "market_cap": 3136007700480
+      "market_cap": 3271090241536
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet Inc.",
       "description": "Parent of Google. Dominates search, digital ads, YouTube and is a major cloud provider.",
       "color": "#4285f4",
-      "price": 266.0,
-      "prev_close": 267.16,
-      "change_pct": -0.43,
-      "trailing_pe": 13.9,
+      "price": 278.2,
+      "prev_close": 267.05,
+      "change_pct": 4.18,
+      "trailing_pe": 14.5,
       "eps": 19.15,
-      "market_cap": 3270203932672
+      "market_cap": 3420190932992
     },
     {
       "ticker": "AMZN",
       "name": "Amazon.com, Inc.",
       "description": "E-commerce and cloud infrastructure leader (AWS). Also expanding in advertising and AI services.",
       "color": "#ff9900",
-      "price": 250.29,
-      "prev_close": 250.36,
-      "change_pct": -0.03,
-      "trailing_pe": 19.9,
+      "price": 259.86,
+      "prev_close": 250.62,
+      "change_pct": 3.68,
+      "trailing_pe": 20.7,
       "eps": 12.57,
-      "market_cap": 2706420269056
+      "market_cap": 2809901875200
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
       "description": "Designs GPUs and AI accelerators. The dominant supplier of chips powering AI training and inference.",
       "color": "#76b900",
-      "price": 123.28,
-      "prev_close": 124.78,
-      "change_pct": -1.2,
-      "trailing_pe": 13.2,
+      "price": 135.95,
+      "prev_close": 124.9,
+      "change_pct": 8.85,
+      "trailing_pe": 14.6,
       "eps": 9.31,
-      "market_cap": 2958719975424
+      "market_cap": 3262799937536
     },
     {
       "ticker": "META",
       "name": "Meta Platforms, Inc.",
       "description": "Social media conglomerate. Operates Facebook, Instagram, WhatsApp and invests heavily in VR/AR.",
       "color": "#0668e1",
-      "price": 677.91,
-      "prev_close": 679.16,
-      "change_pct": -0.18,
-      "trailing_pe": 23.1,
+      "price": 708.79,
+      "prev_close": 679.67,
+      "change_pct": 4.28,
+      "trailing_pe": 24.2,
       "eps": 29.31,
-      "market_cap": 1732901339136
+      "market_cap": 1811838140416
     },
     {
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
       "description": "Electric vehicles, energy storage and solar. Also developing autonomous driving and robotics (Optimus).",
       "color": "#cc0000",
-      "price": 363.56,
-      "prev_close": 366.01,
-      "change_pct": -0.67,
-      "trailing_pe": 404.0,
+      "price": 376.98,
+      "prev_close": 365.45,
+      "change_pct": 3.15,
+      "trailing_pe": 418.8,
       "eps": 0.9,
-      "market_cap": 1437064757248
+      "market_cap": 1490028462080
     }
   ],
   "price_history": {
@@ -210,7 +210,7 @@
         332.77,
         344.37,
         354.0,
-        326.57
+        329.21
       ],
       "color": "#555555"
     },
@@ -337,7 +337,7 @@
         511.91,
         520.9,
         487.2,
-        422.29
+        440.48
       ],
       "color": "#0078d4"
     },
@@ -464,7 +464,7 @@
         343.81,
         279.62,
         294.93,
-        266.0
+        278.2
       ],
       "color": "#4285f4"
     },
@@ -591,7 +591,7 @@
         249.15,
         240.35,
         258.74,
-        250.29
+        259.86
       ],
       "color": "#ff9900"
     },
@@ -718,7 +718,7 @@
         228.02,
         204.31,
         152.31,
-        123.28
+        135.95
       ],
       "color": "#76b900"
     },
@@ -845,7 +845,7 @@
         724.63,
         614.52,
         632.99,
-        677.91
+        708.79
       ],
       "color": "#0668e1"
     },
@@ -972,7 +972,7 @@
         354.81,
         399.81,
         413.73,
-        363.56
+        376.98
       ],
       "color": "#cc0000"
     }
