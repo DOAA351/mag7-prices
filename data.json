@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T02:01:53Z",
+  "last_updated": "2026-12-22T08:44:01Z",
   "stocks": [
     {
       "ticker": "AAPL",
@@ -9,8 +9,8 @@
       "price": 342.01,
       "prev_close": 338.1,
       "change_pct": 1.16,
-      "trailing_pe": 37.1,
-      "eps": 9.23,
+      "trailing_pe": 38.1,
+      "eps": 8.98,
       "market_cap": 4970151673856
     },
     {
@@ -57,8 +57,8 @@
       "price": 141.44,
       "prev_close": 141.28,
       "change_pct": 0.11,
-      "trailing_pe": 14.8,
-      "eps": 9.54,
+      "trailing_pe": 15.2,
+      "eps": 9.31,
       "market_cap": 3394560065536
     },
     {
@@ -81,8 +81,8 @@
       "price": 391.54,
       "prev_close": 392.5,
       "change_pct": -0.24,
-      "trailing_pe": 435.0,
-      "eps": 0.9,
+      "trailing_pe": 412.1,
+      "eps": 0.95,
       "market_cap": 1547662917632
     }
   ],
