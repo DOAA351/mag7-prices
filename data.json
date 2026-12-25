@@ -1,89 +1,89 @@
 {
-  "last_updated": "2026-12-25T00:22:39Z",
+  "last_updated": "2026-12-25T06:37:33Z",
   "stocks": [
     {
       "ticker": "AAPL",
-      "name": "Apple Inc.",
+      "name": "AAPL",
       "description": "Consumer electronics, software and services. Maker of iPhone, Mac, iPad and the iOS ecosystem.",
       "color": "#555555",
       "price": 345.67,
       "prev_close": 342.59,
       "change_pct": 0.9,
-      "trailing_pe": 38.5,
-      "eps": 8.98,
-      "market_cap": 5023339642880
+      "trailing_pe": null,
+      "eps": null,
+      "market_cap": 0
     },
     {
       "ticker": "MSFT",
-      "name": "Microsoft Corporation",
+      "name": "MSFT",
       "description": "Enterprise software, cloud computing (Azure), and productivity tools including Office 365 and Teams.",
       "color": "#0078d4",
       "price": 466.63,
       "prev_close": 461.3,
       "change_pct": 1.16,
-      "trailing_pe": 24.4,
-      "eps": 19.16,
-      "market_cap": 3465285206016
+      "trailing_pe": null,
+      "eps": null,
+      "market_cap": 0
     },
     {
       "ticker": "GOOGL",
-      "name": "Alphabet Inc.",
+      "name": "GOOGL",
       "description": "Parent of Google. Dominates search, digital ads, YouTube and is a major cloud provider.",
       "color": "#4285f4",
       "price": 292.91,
       "prev_close": 289.54,
       "change_pct": 1.16,
-      "trailing_pe": 15.2,
-      "eps": 19.33,
-      "market_cap": 3601035427840
+      "trailing_pe": null,
+      "eps": null,
+      "market_cap": 0
     },
     {
       "ticker": "AMZN",
-      "name": "Amazon.com, Inc.",
+      "name": "AMZN",
       "description": "E-commerce and cloud infrastructure leader (AWS). Also expanding in advertising and AI services.",
       "color": "#ff9900",
       "price": 274.21,
       "prev_close": 273.41,
       "change_pct": 0.29,
-      "trailing_pe": 22.2,
-      "eps": 12.35,
-      "market_cap": 2965070413824
+      "trailing_pe": null,
+      "eps": null,
+      "market_cap": 0
     },
     {
       "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
+      "name": "NVDA",
       "description": "Designs GPUs and AI accelerators. The dominant supplier of chips powering AI training and inference.",
       "color": "#76b900",
       "price": 141.83,
       "prev_close": 140.88,
       "change_pct": 0.67,
-      "trailing_pe": 15.2,
-      "eps": 9.31,
-      "market_cap": 3403919917056
+      "trailing_pe": null,
+      "eps": null,
+      "market_cap": 0
     },
     {
       "ticker": "META",
-      "name": "Meta Platforms, Inc.",
+      "name": "META",
       "description": "Social media conglomerate. Operates Facebook, Instagram, WhatsApp and invests heavily in VR/AR.",
       "color": "#0668e1",
       "price": 736.89,
       "prev_close": 729.6,
       "change_pct": 1.0,
-      "trailing_pe": 25.1,
-      "eps": 29.31,
-      "market_cap": 1883668611072
+      "trailing_pe": null,
+      "eps": null,
+      "market_cap": 0
     },
     {
       "ticker": "TSLA",
-      "name": "Tesla, Inc.",
+      "name": "TSLA",
       "description": "Electric vehicles, energy storage and solar. Also developing autonomous driving and robotics (Optimus).",
       "color": "#cc0000",
       "price": 393.52,
       "prev_close": 393.92,
       "change_pct": -0.1,
-      "trailing_pe": 432.4,
-      "eps": 0.91,
-      "market_cap": 1555489226752
+      "trailing_pe": null,
+      "eps": null,
+      "market_cap": 0
     }
   ],
   "price_history": {
