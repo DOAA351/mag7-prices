@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T03:05:41Z",
+  "last_updated": "2026-12-30T10:36:02Z",
   "stocks": [
     {
       "ticker": "AAPL",
@@ -7,8 +7,8 @@
       "description": "Consumer electronics, software and services. Maker of iPhone, Mac, iPad and the iOS ecosystem.",
       "color": "#555555",
       "price": 343.4,
-      "prev_close": 343.71,
-      "change_pct": -0.09,
+      "prev_close": 343.39,
+      "change_pct": 0.0,
       "trailing_pe": 38.2,
       "eps": 8.98,
       "market_cap": 4990351441920
@@ -19,8 +19,8 @@
       "description": "Enterprise software, cloud computing (Azure), and productivity tools including Office 365 and Teams.",
       "color": "#0078d4",
       "price": 461.84,
-      "prev_close": 464.78,
-      "change_pct": -0.63,
+      "prev_close": 462.07,
+      "change_pct": -0.05,
       "trailing_pe": 24.1,
       "eps": 19.16,
       "market_cap": 3429713575936
@@ -31,10 +31,10 @@
       "description": "Parent of Google. Dominates search, digital ads, YouTube and is a major cloud provider.",
       "color": "#4285f4",
       "price": 285.55,
-      "prev_close": 290.13,
-      "change_pct": -1.58,
+      "prev_close": 284.65,
+      "change_pct": 0.31,
       "trailing_pe": 14.9,
-      "eps": 19.13,
+      "eps": 19.15,
       "market_cap": 3510551445504
     },
     {
@@ -43,10 +43,10 @@
       "description": "E-commerce and cloud infrastructure leader (AWS). Also expanding in advertising and AI services.",
       "color": "#ff9900",
       "price": 273.99,
-      "prev_close": 273.93,
-      "change_pct": 0.02,
+      "prev_close": 274.24,
+      "change_pct": -0.09,
       "trailing_pe": 22.1,
-      "eps": 12.38,
+      "eps": 12.37,
       "market_cap": 2962691457024
     },
     {
@@ -55,8 +55,8 @@
       "description": "Designs GPUs and AI accelerators. The dominant supplier of chips powering AI training and inference.",
       "color": "#76b900",
       "price": 140.11,
-      "prev_close": 141.91,
-      "change_pct": -1.27,
+      "prev_close": 139.84,
+      "change_pct": 0.19,
       "trailing_pe": 15.0,
       "eps": 9.31,
       "market_cap": 3362640101376
@@ -67,8 +67,8 @@
       "description": "Social media conglomerate. Operates Facebook, Instagram, WhatsApp and invests heavily in VR/AR.",
       "color": "#0668e1",
       "price": 722.07,
-      "prev_close": 727.99,
-      "change_pct": -0.81,
+      "prev_close": 720.9,
+      "change_pct": 0.16,
       "trailing_pe": 24.6,
       "eps": 29.31,
       "market_cap": 1845785001984
@@ -79,10 +79,10 @@
       "description": "Electric vehicles, energy storage and solar. Also developing autonomous driving and robotics (Optimus).",
       "color": "#cc0000",
       "price": 384.24,
-      "prev_close": 384.78,
-      "change_pct": -0.14,
-      "trailing_pe": 426.9,
-      "eps": 0.9,
+      "prev_close": 383.6,
+      "change_pct": 0.17,
+      "trailing_pe": 422.2,
+      "eps": 0.91,
       "market_cap": 1518807678976
     }
   ],
